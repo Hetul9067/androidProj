@@ -8,3 +8,5 @@ _MACOSX
 **/.classpath
 **/.idea
 **/gradle
+config.bat
+node_modules
